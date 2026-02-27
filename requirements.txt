@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+openpyxl
+xlrd
+tabulate
+langchain-ollama
+langchain-core
+pydantic
+pydantic-settings
+python-dotenv
+json-repair
+aiofiles
